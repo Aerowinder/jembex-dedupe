@@ -1,5 +1,5 @@
 # Pinned by digest so Dependabot opens a PR (and CI rebuilds) whenever node:26-alpine is updated
-FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb
+FROM node:26-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e
 
 RUN apk add --no-cache su-exec
 
